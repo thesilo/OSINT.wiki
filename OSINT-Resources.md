@@ -1,7 +1,7 @@
 Welcome to the OSINT wiki!
 
 
-## SIGINT
+## ELINT
 
 ### Maps of GPS interference
 https://gpsjam.org/ 
