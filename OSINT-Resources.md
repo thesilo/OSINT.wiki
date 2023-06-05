@@ -5,3 +5,6 @@ Welcome to the OSINT wiki!
 
 ### Maps of GPS interference
 https://gpsjam.org/ 
+
+### Live map of aircraft positions (transponder based)
+https://globe.adsbexchange.com/
